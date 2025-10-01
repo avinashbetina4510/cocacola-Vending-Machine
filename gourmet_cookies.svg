@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="cookieGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F4A460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="chocolateChip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#cookieGradient)" stroke="#D2691E" stroke-width="4"/>
+  
+  <!-- Cookie 1 -->
+  <circle cx="80" cy="80" r="25" fill="#DEB887" stroke="#D2691E" stroke-width="2"/>
+  <circle cx="75" cy="75" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="85" cy="75" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="80" cy="85" r="3" fill="url(#chocolateChip)"/>
+  
+  <!-- Cookie 2 -->
+  <circle cx="120" cy="80" r="25" fill="#DEB887" stroke="#D2691E" stroke-width="2"/>
+  <circle cx="115" cy="75" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="125" cy="75" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="120" cy="85" r="3" fill="url(#chocolateChip)"/>
+  
+  <!-- Cookie 3 -->
+  <circle cx="100" cy="120" r="25" fill="#DEB887" stroke="#D2691E" stroke-width="2"/>
+  <circle cx="95" cy="115" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="105" cy="115" r="3" fill="url(#chocolateChip)"/>
+  <circle cx="100" cy="125" r="3" fill="url(#chocolateChip)"/>
+  
+  <!-- Gourmet text -->
+  <text x="100" y="50" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="16" font-weight="bold">GOURMET</text>
+  <text x="100" y="180" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="14" font-weight="bold">COOKIES</text>
+</svg>

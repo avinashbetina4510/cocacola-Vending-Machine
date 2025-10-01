@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="coffeeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="beanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#654321;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#coffeeGradient)" stroke="#8B4513" stroke-width="4"/>
+  
+  <!-- Coffee bag -->
+  <rect x="70" y="60" width="60" height="80" rx="8" fill="#F5F5DC" stroke="#8B4513" stroke-width="3"/>
+  
+  <!-- Coffee beans -->
+  <ellipse cx="80" cy="90" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="100" cy="85" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="120" cy="90" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="85" cy="105" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="105" cy="105" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="115" cy="105" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="90" cy="120" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  <ellipse cx="110" cy="120" rx="8" ry="12" fill="url(#beanGradient)" stroke="#654321" stroke-width="1"/>
+  
+  <!-- Coffee text -->
+  <text x="100" y="50" text-anchor="middle" fill="#FFD700" font-family="Arial" font-size="16" font-weight="bold">PREMIUM</text>
+  <text x="100" y="180" text-anchor="middle" fill="#FFD700" font-family="Arial" font-size="14" font-weight="bold">COFFEE BEANS</text>
+</svg>

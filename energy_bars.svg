@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="barGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="nutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#barGradient)" stroke="#228B22" stroke-width="4"/>
+  
+  <!-- Energy bar 1 -->
+  <rect x="60" y="80" width="80" height="20" rx="10" fill="#DEB887" stroke="#8B4513" stroke-width="2"/>
+  <rect x="65" y="85" width="70" height="10" rx="5" fill="url(#nutGradient)"/>
+  
+  <!-- Energy bar 2 -->
+  <rect x="60" y="110" width="80" height="20" rx="10" fill="#DEB887" stroke="#8B4513" stroke-width="2"/>
+  <rect x="65" y="115" width="70" height="10" rx="5" fill="url(#nutGradient)"/>
+  
+  <!-- Nuts/seeds on bars -->
+  <circle cx="80" cy="90" r="2" fill="#8B4513"/>
+  <circle cx="100" cy="90" r="2" fill="#8B4513"/>
+  <circle cx="120" cy="90" r="2" fill="#8B4513"/>
+  <circle cx="80" cy="120" r="2" fill="#8B4513"/>
+  <circle cx="100" cy="120" r="2" fill="#8B4513"/>
+  <circle cx="120" cy="120" r="2" fill="#8B4513"/>
+  
+  <!-- Energy text -->
+  <text x="100" y="50" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="bold">ENERGY</text>
+  <text x="100" y="180" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="bold">BARS</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="chipGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bagGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F8FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#chipGradient)" stroke="#FF8C00" stroke-width="4"/>
+  
+  <!-- Chip bag -->
+  <rect x="70" y="60" width="60" height="80" rx="8" fill="url(#bagGradient)" stroke="#FF8C00" stroke-width="3"/>
+  
+  <!-- Chip bag opening -->
+  <rect x="70" y="60" width="60" height="15" rx="8" fill="#FFD700" stroke="#FF8C00" stroke-width="2"/>
+  
+  <!-- Chips inside bag -->
+  <ellipse cx="85" cy="100" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <ellipse cx="100" cy="95" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <ellipse cx="115" cy="100" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <ellipse cx="85" cy="115" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <ellipse cx="100" cy="110" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <ellipse cx="115" cy="115" rx="15" ry="8" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  
+  <!-- Gourmet text -->
+  <text x="100" y="50" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="16" font-weight="bold">GOURMET</text>
+  <text x="100" y="180" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="14" font-weight="bold">CHIPS</text>
+</svg>

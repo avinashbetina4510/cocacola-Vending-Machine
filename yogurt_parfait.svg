@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="yogurtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F8FF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#E6E6FA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DDA0DD;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="berryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF1493;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#yogurtGradient)" stroke="#DDA0DD" stroke-width="4"/>
+  
+  <!-- Parfait glass -->
+  <rect x="80" y="70" width="40" height="60" rx="5" fill="url(#yogurtGradient)" stroke="#DDA0DD" stroke-width="2"/>
+  
+  <!-- Yogurt layer -->
+  <rect x="85" y="75" width="30" height="15" fill="#F0F8FF" stroke="#DDA0DD" stroke-width="1"/>
+  
+  <!-- Granola layer -->
+  <rect x="85" y="90" width="30" height="10" fill="#DEB887" stroke="#D2691E" stroke-width="1"/>
+  
+  <!-- Berry layer -->
+  <rect x="85" y="100" width="30" height="15" fill="url(#berryGradient)" stroke="#FF1493" stroke-width="1"/>
+  
+  <!-- Berries -->
+  <circle cx="90" cy="105" r="3" fill="#FF69B4"/>
+  <circle cx="100" cy="105" r="3" fill="#FF69B4"/>
+  <circle cx="110" cy="105" r="3" fill="#FF69B4"/>
+  <circle cx="95" cy="110" r="3" fill="#FF69B4"/>
+  <circle cx="105" cy="110" r="3" fill="#FF69B4"/>
+  
+  <!-- Yogurt text -->
+  <text x="100" y="50" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="16" font-weight="bold">GREEK</text>
+  <text x="100" y="180" text-anchor="middle" fill="#8B4513" font-family="Arial" font-size="14" font-weight="bold">YOGURT PARFAIT</text>
+</svg>

@@ -1,0 +1,16 @@
+# Coca-Cola Vending Machine Requirements
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# SMS Service
+twilio==8.10.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Python 3.7+ required for:
+# - dataclasses (Python 3.7+)
+# - typing (Python 3.5+)
+# - enum (Python 3.4+)
